@@ -16,6 +16,7 @@ Authoritative source: `docs/roadmap/roadmap.md`.
 | Phase 5 | Token Swaps and Trading | Shipped | ICPSwap routing, live quotes, on-chain slippage protection (`amountOutMin`), failed-swap recovery |
 | Phase 6 | Cloud Storage (icBucket) | Shipped | Decentralized S3-compatible storage tiers, chunked uploads, API keys, renewals, cycle management |
 | Phase 6b | Live Streaming Rooms | Shipped | Public/private/invite-only rooms with client-side WebRTC media |
+| Phase 6c | Infrastructure and Ecosystem | Shipped | On-chain frontend (`icpay.cloud`), `icpay_trade`, `icp_blob_store`, `iccron`, `cnsmangment`, `cdn.icpay.cloud`, Ecosystem Explorer |
 
 ---
 
